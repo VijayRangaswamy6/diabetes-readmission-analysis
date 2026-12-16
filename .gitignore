@@ -1,0 +1,6 @@
+*.xlsx
+*.zip
+diabetic_data.csv
+diseasedata.csv
+.venv/
+__pycache__/
